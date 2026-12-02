@@ -106,6 +106,7 @@ h2 { margin: 20px 0 0; font-size: clamp(36px, 4vw, 48px); font-weight: 500; lett
 .project-number { color: #77746c; font-family: var(--font-mono); font-size: 10px; }
 .card-arrow { color: var(--accent); font-size: 17px; }
 .project-icon { width: 50px; height: 50px; margin: 27px 0 20px; position: relative; display: flex; align-items: center; justify-content: center; color: var(--accent); border: 1px solid #fed00160; font-family: var(--font-mono); font-size: 19px; }
+.icon-tool { font-size: 11px; font-weight: 700; letter-spacing: .05em; }
 .icon-readme { flex-direction: column; align-items: start; padding: 6px 9px; font-size: 14px; }
 .icon-readme i, .icon-cv i, .icon-email i { width: 22px; height: 2px; margin: 2px 0; background: #fed001a1; }
 .icon-readme i:nth-of-type(2) { width: 17px; }
@@ -120,8 +121,11 @@ h2 { margin: 20px 0 0; font-size: clamp(36px, 4vw, 48px); font-weight: 500; lett
 .project-description { min-height: 65px; margin: 12px 0 18px; color: var(--muted); font-size: 12px; line-height: 1.7; }
 .tags { display: flex; flex-wrap: wrap; gap: 7px; margin-bottom: 20px; font-size: 8px; }
 .tags span { padding: 6px 8px; border: 1px solid var(--line); color: #b7b4ab; }
-.card-link { display: flex; justify-content: space-between; align-items: center; margin-top: auto; padding-top: 14px; border-top: 1px solid var(--line); font-size: 11px; font-weight: 600; }
+.project-links { display: flex; align-items: center; gap: 18px; margin-top: auto; padding-top: 14px; border-top: 1px solid var(--line); font-size: 11px; }
+.card-link { display: flex; justify-content: space-between; align-items: center; font-weight: 600; }
 .card-link span { color: var(--accent); font-size: 15px; }
+.source-link { color: var(--muted); font-weight: 500; }
+.source-link span { margin-left: 3px; color: var(--accent); }
 .all-projects { display: table; margin: 28px 0 0 auto; color: var(--muted); font-size: 11px; }
 .all-projects span { margin-left: 8px; color: var(--accent); }
 .mobile-break { display: none; }
@@ -133,7 +137,6 @@ h2 { margin: 20px 0 0; font-size: clamp(36px, 4vw, 48px); font-weight: 500; lett
 .button-dark { background: #191919; color: var(--foreground); }
 .button-dark:hover { background: #343434; }
 .closing-stamp { position: absolute; top: 50%; right: max(32px, calc((100% - 1040px) / 2)); width: 160px; height: 160px; display: grid; place-content: center; border: 1px solid #2a250b55; border-radius: 50%; color: #2e290e; font-family: var(--font-mono); font-size: 10px; line-height: 1.6; letter-spacing: .16em; transform: translateY(-50%) rotate(9deg); }
-.closing-stamp span { position: absolute; top: 10px; right: 10px; font-size: 25px; }
 .site-footer { width: min(1120px, calc(100% - 64px)); min-height: 100px; margin: auto; display: flex; align-items: center; justify-content: space-between; gap: 20px; }
 .footer-wordmark { font-size: 9px; }
 .footer-wordmark .brand-icon { width: 32px; height: 32px; }
@@ -146,8 +149,6 @@ h2 { margin: 20px 0 0; font-size: clamp(36px, 4vw, 48px); font-weight: 500; lett
   .hero-art { width: 290px; height: 320px; transform: scale(.85); transform-origin: center right; }
   h1 { font-size: clamp(44px, 7vw, 62px); }
   .project-grid { grid-template-columns: repeat(2, 1fr); }
-  .project-card:last-child { grid-column: span 2; min-height: 320px; }
-  .project-card:last-child .project-description { min-height: auto; }
   .closing-stamp { right: 8%; opacity: .65; }
   .site-footer { flex-wrap: wrap; padding: 20px 0; }
 }

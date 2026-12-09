@@ -2,6 +2,12 @@
 
 The static homepage for [Thrash Technologies](https://github.com/Thrash-Technologies), featuring the organization's open-source projects.
 
+## Preview
+
+<p align="center">
+  <img src="docs/preview.png" width="70%" alt="Thrash Technologies homepage hero with project navigation">
+</p>
+
 ## Run locally
 
 Serve this directory with any static HTTP server, for example:

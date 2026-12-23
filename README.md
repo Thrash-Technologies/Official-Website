@@ -24,6 +24,15 @@ The workflow in `.github/workflows/pages.yml` publishes the root of the `main` b
 
 ## Featured projects
 
+- [Thrash Archives](https://github.com/Thrash-Technologies/Thrash-Archives) — create, inspect, and extract popular archives entirely in your browser.
+- [Thrash Audios](https://github.com/Thrash-Technologies/Thrash-Audios) — visualize, trim, convert, merge, and adjust audio files locally in your browser.
+- [Thrash PDF](https://github.com/Thrash-Technologies/Thrash-PDF) — merge, split, compress, rotate, and organize PDF documents without uploads.
+- [Thrash Images](https://github.com/Thrash-Technologies/Thrash-Images) — convert, resize, crop, rotate, and create favicon assets from images in your browser.
+- [Thrash Videos](https://github.com/Thrash-Technologies/Thrash-Videos) — compress, trim, convert, and extract media from video files in your browser.
 - [README Generator](https://github.com/Thrash-Technologies/Readme-Generator) — generate a badge-styled README from JSON.
 - [CV Generator](https://github.com/Thrash-Technologies/CV-Generator) — create a themed, selectable-text A4 resume.
 - [Email Sender](https://github.com/Thrash-Technologies/Email-Sender) — send email from a static site using your own Resend credentials.
+
+## License
+
+[GPL-3.0](LICENSE)
